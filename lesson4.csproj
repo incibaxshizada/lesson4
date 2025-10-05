@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="C:\Mac\Home\Documents\lesson4.cs" Link="lesson4.cs" />
+    <Compile Include="C:\Mac\Home\Documents\lesson4.txt" Link="lesson4.txt" />
+    <Compile Include="C:\Mac\Home\Documents\Visual Studio 2022\lesson4.txt" Link="lesson4.txt" />
+  </ItemGroup>
+
+</Project>
